@@ -1,0 +1,33 @@
+{
+  "name": "trainer-template-basic-v2-admin-settings-fixed",
+  "version": "0.2.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "dev:network": "next dev -H 0.0.0.0 -p 3000",
+    "start:network": "next start -H 0.0.0.0 -p 3000",
+    "install:safe": "npm install --legacy-peer-deps --registry=https://registry.npmjs.org/",
+    "clean:install": "npm cache clean --force && npm install --legacy-peer-deps --registry=https://registry.npmjs.org/",
+    "repair:npm": "npm config delete proxy && npm config delete https-proxy && npm config set registry https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.107.0",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  }
+}
