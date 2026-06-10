@@ -1,0 +1,35 @@
+TRAINER TEMPLATE BASIC v2 - FIXED INSTALL
+
+Если npm показывает packages.applied-caas-gateway / openai.org / ETIMEDOUT,
+значит старый package-lock.json был собран во внутренней среде. В этой версии
+package-lock.json исправлен на официальный npm registry.
+
+Запуск на Windows:
+
+1) Распакуйте ZIP в папку без русских букв, например:
+   C:\trainer-template-basic-v2-fixed
+
+2) Откройте папку в VS Code.
+
+3) В терминале VS Code выполните:
+   npm config delete proxy
+   npm config delete https-proxy
+   npm config set registry https://registry.npmjs.org/
+   npm cache clean --force
+   npm install --legacy-peer-deps --registry=https://registry.npmjs.org/
+   npm run dev
+
+4) Откройте сайт:
+   http://localhost:3000
+
+5) Для показа с телефона в одной Wi-Fi сети:
+   npm run dev:network
+   затем откройте на телефоне:
+   http://IP_НОУТБУКА:3000
+
+ВАЖНО:
+- Не запускайте npm install внутри ZIP. Сначала распакуйте ZIP.
+- Если снова будет ETIMEDOUT, попробуйте раздать интернет с телефона.
+- Если npm всё равно лезет на openai.org, выполните:
+  npm config get registry
+  должно показать: https://registry.npmjs.org/
